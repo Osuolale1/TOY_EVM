@@ -1,0 +1,10 @@
+[package]
+name = "evm"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+evm_core = {path = "../../crates/evm_core"}
+primitives = {path = "../../crates/primitives"}
+alloy.workspace = true
+hex = "*"

@@ -1,0 +1,8 @@
+[workspace]
+
+members = ["bins/evm", "crates/evm_core", "crates/primitives"]
+
+[workspace.dependencies]
+alloy = "1.0.41"
+primitives = { path = "./crates/primitives" }
+
